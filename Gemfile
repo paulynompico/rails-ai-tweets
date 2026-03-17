@@ -64,7 +64,7 @@ group :test do
 end
 
 # LLM
-gem "ruby_llm", "~> 1.2.0"
+gem "ruby_llm", "~> 1.14.0"
 
 # Authentication with devise
 gem "devise"
